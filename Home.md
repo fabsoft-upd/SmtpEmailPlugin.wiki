@@ -1,1 +1,1 @@
-The FabSoft Universal Printer Driver (UPD) API documentation is available at: https://github.com/fabsoft-upd/SamplePlugin/wiki
+The FabSoft Desktop Automation Driver (DAD) API documentation is available at: https://github.com/fabsoft-upd/SamplePlugin/wiki
